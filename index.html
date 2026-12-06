@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kami Crochê — Catálogo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="faixa" href="https://wa.me/559188804644"
+     target="_blank" rel="noopener noreferrer">
+    Faça sua encomenda agora pelo Whatsapp!
+  </a>
+
+  <header class="container cabecalho">
+    <a class="marca" href="#">Kami Crochê</a>
+
+    <nav aria-label="Categorias">
+      <a href="#colecao" data-categoria="Roupas">Roupas</a>
+      <a href="#colecao" data-categoria="Amigurumi">Amigurumi</a>
+    </nav>
+
+    <div class="acoes">
+      <button id="tema" type="button" aria-pressed="false">Modo escuro</button>
+      <a class="botao" href="https://wa.me/559188804644"
+         target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="abertura">
+      <div class="introducao">
+        <p class="rotulo">Ateliê</p>
+        <h1>Feito à mão,<br><em>ponto a ponto.</em></h1>
+        <p>Peças de crochê que vestem, decoram e encantam. Conheça a minha coleção!</p>
+        <a class="botao principal" href="#colecao" data-categoria="Todas">
+          Explorar coleção <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <img src="kami-abertura.jpeg"
+           alt="Chaveiro colorido de crochê pendurado em uma bolsa escura">
+    </section>
+
+    <section id="colecao" aria-labelledby="titulo-catalogo">
+      <div class="barra-catalogo">
+        <div>
+          <p class="rotulo">PRODUTOS</p>
+          <h2 id="titulo-catalogo">CATÁLOGO</h2>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar catálogo">
+          <button type="button" data-categoria="Todas" aria-pressed="true">
+            Todas as peças
+          </button>
+          <button type="button" data-categoria="Roupas" aria-pressed="false">
+            Roupas
+          </button>
+          <button type="button" data-categoria="Amigurumi" aria-pressed="false">
+            Amigurumi
+          </button>
+        </div>
+      </div>
+      <p id="resultado" class="sr-only" role="status"></p>
+      <div id="produtos" class="grade"></div>
+      <noscript>Ative o JavaScript para ver as peças do catálogo.</noscript>
+    </section>
+  </main>
+
+  <footer>
+    <p>Kami Crochê · Peças artesanais feitas à mão.</p>
+    <p>Curuçá - Belém &nbsp; 2026</p>
+  </footer>
+</body>
+</html>
